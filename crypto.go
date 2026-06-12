@@ -8,7 +8,7 @@ import (
 	"encoding/hex"
 	"io"
 )
-
+//Generate ID Function
 func generateID() string {
 	buf := make([]byte, 32)
 	io.ReadFull(rand.Reader, buf)
